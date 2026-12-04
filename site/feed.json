@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T15:05:07.456Z",
+  "generatedAt": "2026-12-04T13:26:36.258Z",
   "items": [
     {
       "id": "feed-b0689cf87ab570",
@@ -784,10 +784,10 @@
   ],
   "meta": {
     "sourcesChecked": 5,
-    "itemsCollected": 27,
+    "itemsCollected": 451,
     "itemsPublished": 20,
     "newItems": 0,
-    "candidates": 15,
+    "candidates": 20,
     "batches": 2,
     "batchSize": 10,
     "model": "gemini-3.5-flash-lite",
