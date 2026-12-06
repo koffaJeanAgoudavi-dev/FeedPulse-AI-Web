@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T20:31:42.310Z",
+  "generatedAt": "2026-12-06T07:37:28.036Z",
   "items": [
     {
       "id": "feed-b0689cf87ab570",
@@ -209,7 +209,7 @@
       "sourceName": "arXiv cs.AI",
       "sourceUrl": "https://arxiv.org/abs/2611.27056",
       "publishedAt": "2026-11-23T05:00:00.000Z",
-      "imageUrl": "",
+      "imageUrl": "https://ar5iv.labs.arxiv.org/html/2611.27056/assets/figures/lsq_theory.png",
       "translations": {
         "en": {
           "title": "RelaxQAT: Continuous Relaxation for Quantization-Aware Training",
@@ -248,7 +248,7 @@
       "sourceName": "arXiv cs.AI",
       "sourceUrl": "https://arxiv.org/abs/2611.27064",
       "publishedAt": "2026-11-23T05:00:00.000Z",
-      "imageUrl": "",
+      "imageUrl": "https://ar5iv.labs.arxiv.org/html/2611.27064/assets/vdtm_architecture_v2.png",
       "translations": {
         "en": {
           "title": "Dynamic Token Merging for Efficient Vision-Language Models",
@@ -287,7 +287,7 @@
       "sourceName": "arXiv cs.AI",
       "sourceUrl": "https://arxiv.org/abs/2611.27068",
       "publishedAt": "2026-11-23T05:00:00.000Z",
-      "imageUrl": "",
+      "imageUrl": "https://ar5iv.labs.arxiv.org/html/2611.27068/assets/case_main.png",
       "translations": {
         "en": {
           "title": "Decision Models As General-Purpose Process Reward Models",
@@ -326,7 +326,7 @@
       "sourceName": "arXiv cs.AI",
       "sourceUrl": "https://arxiv.org/abs/2611.27089",
       "publishedAt": "2026-11-23T05:00:00.000Z",
-      "imageUrl": "",
+      "imageUrl": "https://ar5iv.labs.arxiv.org/assets/ar5iv.png",
       "translations": {
         "en": {
           "title": "Spatial Reasoning through Weight-Space Programming and LoRA",
@@ -365,7 +365,7 @@
       "sourceName": "arXiv cs.AI",
       "sourceUrl": "https://arxiv.org/abs/2611.27100",
       "publishedAt": "2026-11-23T05:00:00.000Z",
-      "imageUrl": "",
+      "imageUrl": "https://ar5iv.labs.arxiv.org/assets/ar5iv.png",
       "translations": {
         "en": {
           "title": "Quantifying Chain-of-Thought Faithfulness and Efficiency in LLMs",
@@ -404,7 +404,7 @@
       "sourceName": "arXiv cs.AI",
       "sourceUrl": "https://arxiv.org/abs/2611.27116",
       "publishedAt": "2026-11-23T05:00:00.000Z",
-      "imageUrl": "",
+      "imageUrl": "https://ar5iv.labs.arxiv.org/assets/ar5iv.png",
       "translations": {
         "en": {
           "title": "CoEvoBench: Can LLMs Drive Recursive Co-Evolution of Agentic Systems?",
@@ -443,7 +443,7 @@
       "sourceName": "arXiv cs.AI",
       "sourceUrl": "https://arxiv.org/abs/2611.27121",
       "publishedAt": "2026-11-23T05:00:00.000Z",
-      "imageUrl": "",
+      "imageUrl": "https://ar5iv.labs.arxiv.org/assets/ar5iv.png",
       "translations": {
         "en": {
           "title": "Portable Active Recovery for Vision-Inertial Drones Under Outages",
@@ -482,7 +482,7 @@
       "sourceName": "arXiv cs.AI",
       "sourceUrl": "https://arxiv.org/abs/2611.27125",
       "publishedAt": "2026-11-23T05:00:00.000Z",
-      "imageUrl": "",
+      "imageUrl": "https://ar5iv.labs.arxiv.org/html/2611.27125/assets/figToy_validation.png",
       "translations": {
         "en": {
           "title": "Understanding Learning Dynamics of On-Policy Distillation Failures",
@@ -521,7 +521,7 @@
       "sourceName": "arXiv cs.AI",
       "sourceUrl": "https://arxiv.org/abs/2611.27133",
       "publishedAt": "2026-11-23T05:00:00.000Z",
-      "imageUrl": "",
+      "imageUrl": "https://ar5iv.labs.arxiv.org/html/2611.27133/assets/mapes_framework.png",
       "translations": {
         "en": {
           "title": "MAPES: Multi-Value Alignment Pipeline via Expert Specialization",
@@ -599,7 +599,7 @@
       "sourceName": "arXiv cs.AI",
       "sourceUrl": "https://arxiv.org/abs/2611.26663",
       "publishedAt": "2026-11-23T05:00:00.000Z",
-      "imageUrl": "",
+      "imageUrl": "https://ar5iv.labs.arxiv.org/html/2611.26663/assets/figures/v6_results/00_rq1_productivity_2x2.png",
       "translations": {
         "en": {
           "title": "How AI Team Size and Formation Shape Brainstorming",
@@ -638,7 +638,7 @@
       "sourceName": "arXiv cs.AI",
       "sourceUrl": "https://arxiv.org/abs/2611.26717",
       "publishedAt": "2026-11-23T05:00:00.000Z",
-      "imageUrl": "",
+      "imageUrl": "https://ar5iv.labs.arxiv.org/html/2611.26717/assets/figures/example_graph.png",
       "translations": {
         "en": {
           "title": "Synthesizing CTI Knowledge Graphs via Generation by Simulation",
@@ -677,7 +677,7 @@
       "sourceName": "arXiv cs.AI",
       "sourceUrl": "https://arxiv.org/abs/2611.26722",
       "publishedAt": "2026-11-23T05:00:00.000Z",
-      "imageUrl": "",
+      "imageUrl": "https://ar5iv.labs.arxiv.org/assets/ar5iv.png",
       "translations": {
         "en": {
           "title": "TOUMAII: A 4.5M-Pair Tool-Calling Preference Dataset",
@@ -716,7 +716,7 @@
       "sourceName": "arXiv cs.AI",
       "sourceUrl": "https://arxiv.org/abs/2611.26782",
       "publishedAt": "2026-11-23T05:00:00.000Z",
-      "imageUrl": "",
+      "imageUrl": "https://ar5iv.labs.arxiv.org/html/2611.26782/assets/media/chatmd_workflow_2.png",
       "translations": {
         "en": {
           "title": "ChatAtom: Multi-Agent LLM System for Molecular Dynamics",
@@ -755,7 +755,7 @@
       "sourceName": "arXiv cs.AI",
       "sourceUrl": "https://arxiv.org/abs/2611.26794",
       "publishedAt": "2026-11-23T05:00:00.000Z",
-      "imageUrl": "",
+      "imageUrl": "https://ar5iv.labs.arxiv.org/html/2611.26794/assets/figs/teaser.png",
       "translations": {
         "en": {
           "title": "HERMES: Interpretable Tumor Immune Microenvironment Reasoning",
